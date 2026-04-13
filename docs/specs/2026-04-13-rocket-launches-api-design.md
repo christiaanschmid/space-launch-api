@@ -8,7 +8,7 @@ The API is both a portfolio piece and a public service — clean architecture, g
 
 ## Architecture
 
-**Approach:** Monolithic Laravel 12 application. Single codebase handles API serving, data sync, auth, and rate limiting. Queue workers handle sync jobs.
+**Approach:** Monolithic Laravel 13 application. Single codebase handles API serving, data sync, auth, and rate limiting. Queue workers handle sync jobs.
 
 **Database:** MySQL
 **External Data Source:** Launch Library 2 API (thespacedevs.com)
